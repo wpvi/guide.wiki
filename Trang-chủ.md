@@ -1,1 +1,0 @@
-Chào mừng các bạn đến với tài liệu hướng dẫn sử dụng WordPress được dịch, biên tập và xây dựng nội dung bởi #wpvi team.
