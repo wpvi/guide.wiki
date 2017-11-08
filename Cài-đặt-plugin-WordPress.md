@@ -6,7 +6,7 @@ Cài đặt plugin WordPress giúp mở rộng thêm nhiều chức năng cho we
 
 **Bước 2:** Truy cập menu Gói mở rộng, mục **Cài đặt mới**
 
-!(https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-1.png)
+![Cài đặt plugin mới](https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-1.png)
 
 Bạn có thể lựa chọn cài đặt Plugin từ thư viện Plugin miễn phí của WordPress hoặc cài đặt từ file nén .zip tại máy tính của mình.
 
@@ -14,15 +14,15 @@ Bạn có thể lựa chọn cài đặt Plugin từ thư viện Plugin miễn p
 
 Tìm kiếm tên plugin ở mục Tìm kiếm gói mở rộng. Bạn có thể nhập tên Plugin, hoặc từ khoá gợi ý bằng tiếng Anh, ví dụ “contact form“, “security“, “anti-spam“. Các kết quả phù hợp sẽ hiện ra.
 
-!(https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-2-768x138.png)
+![Tìm kiếm plugin WordPress](https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-2-768x138.png)
 
-Click vào nút “Cài đặt ngay bây giờ” để bắt đầu cài đặt. Quá trình cài đặt sẽ bắt đầu.
+Click vào nút **“Cài đặt ngay bây giờ”** để bắt đầu cài đặt. Quá trình cài đặt sẽ bắt đầu.
 
-!(https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-3-1024x437.png)
+![Cài đặt plugin WordPress](https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-3-1024x437.png)
 
 Sau đó, bạn chi cần click “Kích hoạt” để plugin được kích hoạt.
 
-!(https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-4-1024x442.png)
+![Kích hoạt plugin WordPress](https://vi.wordpress.org/files/2017/09/wp-install-new-plugin-4-1024x442.png)
 
 >
 Nhiều plugin sẽ yêu cầu bạn tiếp tục các bước cấu hình để plugin có thể hoạt động tốt. Vui lòng tham khảo tài liệu hướng dẫn của nhà phát triển plugin để nắm rõ hơn.
